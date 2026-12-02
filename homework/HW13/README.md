@@ -1,6 +1,6 @@
 # 第十三週習題：用 AI + minilib 學 Lean 證明
 
-我用 **[claude]((https://claude.ai/share/d718e31c-cd0b-4281-a71d-248fe42c2b3e))**
+我用 **[claude](https://claude.ai/share/d718e31c-cd0b-4281-a71d-248fe42c2b3e)**
 
 這次作業是讀 issue #16 的參考資料，實際安裝 Lean、編譯 minilib，並用實驗確認「什麼叫證明完畢」。我把 Lean 4.36.0 裝好，clone `lean-minilib` 後執行 `lake build`，80 個工作全部通過（約 25 秒）。另外寫了 `Lab.lean` 與 `LabBad.lean` 兩個實驗檔，放在 lean-minilib 根目錄，用 `lake env lean ...` 就能重現下面的結果。
 
